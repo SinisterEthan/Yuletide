@@ -1,0 +1,9 @@
+# Allow-list: everything is ignored except the README and the showcase pictures.
+# Nothing else (source, dll, configs, logs, art sources, backups, secrets) can be committed by accident.
+*
+!.gitignore
+!.gitattributes
+!README.md
+!docs/
+!docs/showcase/
+!docs/showcase/*.jpg

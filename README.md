@@ -18,8 +18,8 @@ Every creature has its own model and its own attacks. Their stats match the vani
 | Gingerbread Warrior, Gingerbread Brute | Black Forest |
 | Rogue Elf Scout | Swamp and Mountains |
 | Rogue Elf Archer, Rogue Elf Shaman | Mountains |
-| Living Snowman, Reindeer, Yule Goat | Mountains |
-| Grinch | Mountains: wakes in his lair, a cave full of stolen presents. Also a rare night spawn |
+| Living Snowman, Reindeer, Golden Goat | Mountains |
+| Mountain Grump | Mountains: wakes in his lair, a cave full of stolen presents. Also a rare night spawn |
 | Jack Frost | Mountains, rare, at night in a snowstorm |
 | Gift Goblin | Plains. Snatches presents and runs off with them |
 | Ember Gingerbread, Ember Brute | Ashlands |
@@ -39,13 +39,13 @@ Santa is a merchant who has made camp at a few fixed spots in the Mountains. Mon
 - Santa hat and Santa belt
 - Reindeer harness and sleigh bell
 - Wrapped presents (open one for a random item you have already discovered)
-- Yule wool, sugar, ginger root and beet seeds
+- Golden wool, sugar, ginger root and beet seeds
 
 ## Weapons
 
 ![Festive Arsenal](https://raw.githubusercontent.com/SinisterEthan/Yuletide/main/docs/showcase/sheet_weapons.jpg)
 
-Fifteen weapons: Yule Splitter, Krampus Cleaver, Aurora Splitter, Candy Cane Mace, Nutcracker Hammer, Holiday Ham Club, Ember Ham, Turkey Leg Club (you can take a bite of it in hand), Ember Greatsword, Frost Candied Staff, Snowball Sling, Icicle Spear, Fruitcake Brick, Mitten Fists and Jingle Knuckles.
+Fifteen weapons: Snowflake Splitter, Krampus Cleaver, Aurora Splitter, Candy Cane Mace, Nutcracker Hammer, Holiday Ham Club, Ember Ham, Turkey Leg Club (you can take a bite of it in hand), Ember Greatsword, Frost Candied Staff, Snowball Sling, Icicle Spear, Fruitcake Brick, Mitten Fists and Jingle Knuckles.
 
 ## Raids
 
@@ -75,7 +75,7 @@ A gingerbread building set on the hammer: walls, windows, doors, roofs, floors, 
 
 ![Yule Lights](https://raw.githubusercontent.com/SinisterEthan/Yuletide/main/docs/showcase/sheet_lights.jpg)
 
-Decorations: Yule tree, snowman, nutcrackers, lamp posts, hanging lanterns, mistletoe, wreath, garland, aurora lights, stockings, gift chests, advent calendar, Yule log hearth and the Krampus altar.
+Decorations: Christmas tree, snowman, nutcrackers, lamp posts, hanging lanterns, mistletoe, wreath, garland, aurora lights, stockings, gift chests, advent calendar, great log hearth and the Krampus altar.
 
 ## Sleds and sleighs
 
@@ -89,7 +89,7 @@ Festive food and drinks, ginger and chestnut pickables, and new plantable crops.
 ## Installation
 Install with a mod manager (r2modman, Thunderstore Mod Manager or Gale), or by hand: put `Yuletide.dll` in `BepInEx/plugins/Yuletide/`. Needs BepInEx and Jotunn.
 
-Every player and the server need the mod. Santa's camps and the Grinch's lairs are placed when the world generates an area, so in an existing world they appear only in Mountains you have not explored yet.
+Every player and the server need the mod. Santa's camps and the Mountain Grump's lairs are placed when the world generates an area, so in an existing world they appear only in Mountains you have not explored yet.
 
 ## Configuration
 The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
@@ -97,7 +97,7 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 - **Raids**: turn each raid on or off.
 - **Krampus**: naughty list drop chance in the Deep North and the Ashlands.
 - **Presents**: whether they open, the golden ticket chance and excluded items.
-- **Decorations**: stockings only during Yule, and the Yule date window.
+- **Decorations**: stockings only during the festive season, and its date window.
 - **Sleds**: hitch distance and how sleds right themselves.
 - **Turkey leg club**: the key to take a bite (default Y).
 - **Santa**: his red coat and hat placement.

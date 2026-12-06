@@ -55,12 +55,12 @@ Seven raids that come to your base once you have beaten the boss they need:
 
 | Raid | Unlocked by |
 |---|---|
-| Elf Ambush (night) | Eikthyr |
 | Gingerbread Uprising | The Elder |
-| Snowstorm Siege | Bonemass |
+| Elf Ambush (night) | Bonemass |
+| Snowstorm Siege | Moder |
 | Elf Warband | Moder |
-| The Mouse King's Army | Moder |
-| Ember Uprising | The Queen |
+| The Mouse King's Army | Yagluth |
+| Ember Uprising | Fader |
 | Krampus Night (night) | Krampus |
 
 ## Building and decorations

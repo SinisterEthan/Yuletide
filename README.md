@@ -29,7 +29,7 @@ Every creature has its own model and its own attacks. Their stats match the vani
 ![Holiday Hordes](https://raw.githubusercontent.com/SinisterEthan/Yuletide/main/docs/showcase/sheet_groups.jpg)
 
 ### Krampus
-Krampus is a late-game boss. His summon item, the naughty list, is a rare drop from creatures of the Ashlands and the Deep North. Offer it at the Krampus altar to call him. He swings his chain, hooks and reels in anyone who keeps their distance, breathes fire, stomps the ground into a burning circle, throws coal once he is hurt, and calls six demons when he is nearly dead. Beating him unlocks the Krampus Night raid.
+Krampus is a late-game boss. His summon item, the naughty list, is a rare drop from creatures of the Ashlands and the Deep North. Offer it at the Krampus altar to call him. He swings his chain, hooks and reels in anyone who keeps their distance, breathes fire, stomps the ground into a burning circle, throws coal once he is hurt, and calls six demons when he is nearly dead. Beating him unlocks the Krampus Night raid, and his horns are what the Krampus weapons are forged from.
 
 ## Santa's camp
 
@@ -45,7 +45,9 @@ Santa is a merchant who has made camp at a few fixed spots in the Mountains. Mon
 
 ![Festive Arsenal](https://raw.githubusercontent.com/SinisterEthan/Yuletide/main/docs/showcase/sheet_weapons.jpg)
 
-Fifteen weapons: Snowflake Splitter, Krampus Cleaver, Aurora Splitter, Candy Cane Mace, Nutcracker Hammer, Holiday Ham Club, Ember Ham, Turkey Leg Club (you can take a bite of it in hand), Ember Greatsword, Frost Candied Staff, Snowball Sling, Icicle Spear, Fruitcake Brick, Mitten Fists and Jingle Knuckles.
+Eighteen weapons: Snowflake Splitter, Krampus Cleaver, Aurora Splitter, Candy Cane Mace, Nutcracker Hammer, Holiday Ham Club, Ember Ham, Turkey Leg Club (you can take a bite of it in hand), Ember Greatsword, Frost Candied Staff, Snowball Sling, Icicle Spear, Fruitcake Brick, Mitten Fists and Jingle Knuckles.
+
+From Krampus' horns: the Krampus Scythe (its sweep reaps what it cuts a step closer to you), the Chain Staff (a hooked bolt on a chain that drags the target to your feet) and the Krampus Greatsword (its overhead slam bursts chains out of the ground that bind everything it hits).
 
 ## Raids
 
@@ -98,6 +100,7 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 - **Krampus**: naughty list drop chance in the Deep North and the Ashlands.
 - **Presents**: whether they open, the golden ticket chance and excluded items.
 - **Decorations**: stockings only during the festive season, and its date window.
+- **Spawning**: a hard cap on Yule creatures per area and a short grace time before a fresh area fills up.
 - **Sleds**: hitch distance and how sleds right themselves.
 - **Turkey leg club**: the key to take a bite (default Y).
 - **Santa**: his red coat and hat placement.

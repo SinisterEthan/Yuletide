@@ -95,7 +95,7 @@ Every player and the server need the mod. Santa's camps and the Mountain Grump's
 
 ## Configuration
 The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
-- **Mob balance**: scaling profile Auto, Vanilla or Path of Valheiman, with multipliers for mob and boss health and damage, weapon damage and food. Auto detects Path of Valheiman.
+- **Mob balance**: multipliers for mob and boss health and damage, Krampus' late-game strength, weapon damage and food.
 - **Raids**: turn each raid on or off.
 - **Krampus**: naughty list drop chance in the Deep North and the Ashlands.
 - **Presents**: whether they open, the golden ticket chance and excluded items.
@@ -108,7 +108,7 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 - **Santa**: his red coat and hat placement.
 
 ## Compatibility
-- Path of Valheiman: detected automatically. The mod uses a balance profile made for it.
+- Path of Valheiman and other scaling mods: Yuletide has no special profile for them; they scale its mobs, weapons and food like anything else in the game.
 
 ## Credits
 Made by OblitusEs. Built with BepInEx and Jotunn.

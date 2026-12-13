@@ -101,6 +101,8 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 - **Presents**: whether they open, the golden ticket chance and excluded items.
 - **Decorations**: stockings only during the festive season, and its date window.
 - **Spawning**: a hard cap on Yule creatures per area and a short grace time before a fresh area fills up.
+- **Performance**: how far away Yuletide buildings, decorations, creatures and drops are still drawn, and texture compression.
+- **Debug**: verbose logging, off by default.
 - **Sleds**: hitch distance and how sleds right themselves.
 - **Turkey leg club**: the key to take a bite (default Y).
 - **Santa**: his red coat and hat placement.
@@ -110,5 +112,7 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 
 ## Credits
 Made by OblitusEs. Built with BepInEx and Jotunn.
+
+Special thanks to Soloredis for helping set up LODs, and for pointing out that I had forgotten about them.
 
 Changelog: see the Changelog tab.

@@ -2,7 +2,7 @@
 
 ![Yuletide](https://raw.githubusercontent.com/SinisterEthan/Yuletide/main/docs/showcase/hero_banner.jpg)
 
-A festive Yule mod for Valheim. It adds gingerbread folk, rogue elves and winter beasts, Krampus as a late-game boss, Yule raids, festive weapons, Santa's camp in the Mountains, a gingerbread building set, decorations that glow at night, and sleighs pulled by your own tamed reindeer.
+A festive Yule mod for Valheim. It adds gingerbread folk, rogue elves and winter beasts, Krampus as a late-game boss, Yule raids, festive weapons, nine armor sets, Santa's camp in the Mountains, a gingerbread building set, decorations that glow at night, and sleighs pulled by your own tamed reindeer.
 
 Found a bug or have feedback? Join the Discord: https://discord.gg/NYysUcywHZ
 
@@ -48,6 +48,26 @@ Santa is a merchant who has made camp at a few fixed spots in the Mountains. Mon
 Eighteen weapons: Snowflake Splitter, Krampus Cleaver, Aurora Splitter, Candy Cane Mace, Nutcracker Hammer, Holiday Ham Club, Ember Ham, Turkey Leg Club (you can take a bite of it in hand), Ember Greatsword, Frost Candied Staff, Snowball Sling, Icicle Spear, Fruitcake Brick, Mitten Fists and Jingle Knuckles.
 
 From Krampus' horns: the Krampus Scythe (its sweep reaps what it cuts a step closer to you), the Chain Staff (a hooked bolt on a chain that drags the target to your feet) and the Krampus Greatsword (its overhead slam bursts chains out of the ground that bind everything it hits).
+
+## Armor
+
+![Festive Armor](https://raw.githubusercontent.com/SinisterEthan/Yuletide/main/docs/showcase/sheet_armor.jpg)
+
+Nine armor sets. Wear three pieces of a set for its set bonus. Each upgrade is made from the piece of the set before it.
+
+| Set | Tier | How to get it | Set bonus |
+|---|---|---|---|
+| Santa's outfit | Heavy, Mountains | Bought from Santa at his camp: hat, coat, trousers and belt | Carry weight +100, resistant to cold, carts are easier to pull |
+| Ember Santa | Heavy, Plains | Forge (level 4): Santa's hat, coat or trousers + ember gingerbread and black metal | Carry weight +150, resistant to cold and fire |
+| Elf | Light archer, Mountains | Workbench (level 3): reindeer hide, golden wool, candy canes and silver | Bows +10, running costs 15% less stamina |
+| Winter elf | Light archer, Plains | Workbench (level 4): Elf pieces + linen thread and black metal | Bows +15, running costs 25% less stamina, resistant to cold |
+| Krampus | Medium, Ashlands | Black forge: Krampus' chains and coal + flametal, asksvin hide and charred bones | Stamina regenerates 15% faster, resistant to fire |
+| Black Krampus | Medium, Deep North | Black forge (level 2): Krampus pieces + gold, moose hide and frost cores | Stamina regenerates 25% faster, resistant to fire and poison |
+| Golden wool | Mage, Mountains | Workbench (level 3): golden wool and silver | Eitr regenerates 10% faster, resistant to cold |
+| Frost | Mage, Plains | Workbench (level 4): Golden wool pieces + frost sap, freeze glands and linen thread | Eitr regenerates 20% faster, elemental magic +10, resistant to cold |
+| Aurora | Mage, Mistlands | Galdr table: Frost pieces + aurora shards, eitr and scale hide | Eitr regenerates 30% faster, elemental magic +15, resistant to cold and lightning |
+
+Santa's coat and the Ember Santa coat are hip-length jackets. The robes have cloth skirts that swing as you move, and the Krampus harness has loose hanging chains. Dropped armor lies on the ground like vanilla armor.
 
 ## Raids
 
@@ -102,6 +122,7 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 - **Decorations**: stockings only during the festive season, and its date window.
 - **Spawning**: a hard cap on Yule creatures per area and a short grace time before a fresh area fills up.
 - **Performance**: how far away Yuletide buildings, decorations, creatures and drops are still drawn, and texture compression.
+- **Graphics**: use the item and building models built in Unity (on by default; off goes back to the older setup).
 - **Debug**: verbose logging, off by default.
 - **Sleds**: hitch distance and how sleds right themselves.
 - **Turkey leg club**: the key to take a bite (default Y).

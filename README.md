@@ -121,6 +121,7 @@ The config file `oblitus.yuletide.cfg` is in `BepInEx/config`. Main options:
 - **Presents**: whether they open, the golden ticket chance and excluded items.
 - **Decorations**: stockings only during the festive season, and its date window.
 - **Spawning**: a hard cap on Yule creatures per area and a short grace time before a fresh area fills up.
+- **Aggro**: how long Yule creatures chase you. ChaseLimits (on), GiveUpDistance (50 m from where the chase began), LoseSightSeconds (6 s out of sight), IgnoreSecondsAfterGiveUp (15 s), CloseRange (10 m, never gives up this close), HearRange (20 m), ViewRange (30 m) and GingerbreadManViewRange (20 m).
 - **Performance**: how far away Yuletide buildings, decorations, creatures and drops are still drawn, and texture compression.
 - **Graphics**: use the item and building models built in Unity (on by default; off goes back to the older setup).
 - **Debug**: verbose logging, off by default.
@@ -137,3 +138,7 @@ Made by OblitusEs. Built with BepInEx and Jotunn.
 Special thanks to Soloredis for helping set up LODs, and for pointing out that I had forgotten about them.
 
 Changelog: see the Changelog tab.
+
+---
+
+If you enjoy my mods, you can support me on **Ko-fi: https://ko-fi.com/oblituses**
